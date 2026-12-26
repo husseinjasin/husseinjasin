@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Hussein Jasin
 
-### ☁️ Cloud & DevOps Engineer | AWS | Terraform | Docker | Linux
+### ☁️ Cloud & DevOps Engineer | AWS | Terraform | Docker | Linux | CI/CD
 
 ---
 
@@ -12,7 +12,7 @@
 - 🔄 Learning CI/CD and automation
 - 🐧 Linux & Bash
 - 🐍 Python (basic)
-- 🎯 Looking for Junior Cloud / DevOps opportunities
+- 🎯 Looking for  Cloud / DevOps opportunities
 
 ---
 
@@ -40,7 +40,7 @@ TCP/IP • DNS • DHCP • VPC • Load Balancing
 - 🌐 CompTIA Network+
 - 🖥️ CompTIA A+
 - ☁️ AWS re/Start Graduate
-- ☁️ Microsoft Certified: Azure Fundamentals (in progress)
+- ☁️ Microsoft Certified: Azure Fundamentals
 
 ---
 
